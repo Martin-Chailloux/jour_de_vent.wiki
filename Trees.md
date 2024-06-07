@@ -43,5 +43,3 @@ Curve based system to quickly generate trees.
 * It was intended for our vegetation, but it is actually a generic noise machine
 
 ![trees_anim](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/12d1c5c9-0355-4b49-a273-86df3f2c4fc9)
-
-[Back to top](#Trees)
