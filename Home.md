@@ -1,6 +1,6 @@
 ## 1. Generators
 > Quick creation of assets for  our decors, easy to iterate. Autorigs for trees and bushes in the wind. 
-* [Trees](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Generators#trees)
+* [Trees](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Trees)
 * [Grass](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Grass)
 * [Fences](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Fences)
 
