@@ -3,7 +3,7 @@
 * [Dynamics](#dynamics)
 * [Extract faces](#extract-faces)
 * [LOD +](#lod-+)
-* [Caméra selector](#camera-selector)
+* [Camera selector](#camera-selector)
 * [Cyclist constraints](#cyclist-constraints)
 
 
@@ -13,5 +13,5 @@
 > Based on maya's bonus tools dynamic setup, this tool helps to setup and work with them.
 ## Extract faces
 ## LOD +
-## Caméra selector
+## Camera selector
 ## Cyclist constraints
