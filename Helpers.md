@@ -15,7 +15,15 @@
 
 ## Dynamics
 > Based on maya's bonus tools dynamic setup, this tool helps to setup and work with them.
+
+
 ## Extract faces
+
 ## LOD +
+> Duplicates a group and add subdivisions to every asset in it.
+
+![lod](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/1f8aa459-9ccd-42df-afc9-34282de86bb3)
+
+
 ## Camera selector
 ## Cyclist constraints
