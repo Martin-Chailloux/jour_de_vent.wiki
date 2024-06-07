@@ -1,13 +1,16 @@
-## 1. Generators
+## 1. Autorig
+> Autorig for humans and quadrupeds. It uses controllers as guides to determine joints' placement. 
+
+## 2. Generators
 > Quick creation of assets for  our decors, easy to iterate. Autorigs for trees and bushes in the wind. 
 * [Trees](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Trees)
 * [Grass](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Grass)
 * [Fences](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Fences)
 
-## 2. Wind deformer
+## 3. Wind deformer
 > Simulates the [wind](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Wind-deformer)'s effects on any asset, using an ocean shader with maya's texture deformer.
 
-## 3. Helpers
+## 4. Helpers
 > [Tools](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Helpers/_edit) to help other members of the team to work faster.
 * Props rigger
 * Dynamics
