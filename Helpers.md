@@ -16,6 +16,7 @@
 ## Dynamics
 > Based on maya's bonus tools dynamic setup, this tool helps to setup and work with them.
 
+![dynamics_maker](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/e4357b74-b735-4282-b581-7b88d461178e)
 
 ## Extract faces
 
