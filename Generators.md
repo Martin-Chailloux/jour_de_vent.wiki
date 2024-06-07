@@ -1,5 +1,7 @@
 # Trees
 Curve based system to quickly generate trees.
+[code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Trees)
+
 1. [Modeling](#1-modeling)
 2. [Rigging](#2-rigging)
 3. [Animation](#3-animation)
@@ -11,7 +13,7 @@ Curve based system to quickly generate trees.
 
 ![trees](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/a730543f-b094-491d-8f58-4ce60e218c07)
 
-### 1. Modeling
+### 1. Modeling 
 * Place curves with a hierarchy that matches the branches of a real tree.
 * Click "Generate"
 * Each curve becomes a group of leaves (a branch of the tree).
@@ -34,9 +36,13 @@ Curve based system to quickly generate trees.
 * Parameters let you customize the orientation of the controllers to match the asset.
 * The same tool was used for the bushes ! With a corresponding branch hierarchy.
 
+![trees_rig](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/9b091ef3-501a-4799-b32c-304ed14897fd)
+
 ### 3. Animation
 * Select a channel
 * Click "Animate"
 * It was intended for our vegetation, but it is actually a generic noise machine
+
+![trees_anim](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/12d1c5c9-0355-4b49-a273-86df3f2c4fc9)
 
 [Back to top](#Trees)
