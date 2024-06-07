@@ -2,6 +2,7 @@ Grass planes generator, aimed at receiving the [Wind Deformer](https://github.co
 
 * Based on pre-selected planes length
 * Automatic UV distribution
+* Smaller planes are placed in front of larger planes
 
 ![grass](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/b3a72488-ea9e-4946-902a-b4478bce36c6)
 
