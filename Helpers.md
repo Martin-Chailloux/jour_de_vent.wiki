@@ -19,6 +19,10 @@
 ![dynamics_maker](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/e4357b74-b735-4282-b581-7b88d461178e)
 
 ## Extract faces
+> Duplicates selected faces into a new mesh. Useful to start modeling cloth assets.
+
+![extract_faces](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/56647e09-b50e-4817-bd8f-450ebfadfc0c)
+
 
 ## Increase LOD
 > Duplicates a group and add subdivisions to every asset in it.
