@@ -1,4 +1,3 @@
-# Trees
 Curve based system to quickly generate trees.
 [code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Trees)
 
