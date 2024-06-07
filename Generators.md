@@ -1,5 +1,9 @@
 # Trees
 Curve based system to quickly generate trees.
+1. [Modeling](#1-modeling)
+2. [Rigging](#2-rigging)
+3. [Animation](#3-animation)
+
 
 ![trees1](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/0f709348-24f2-4049-b4f6-b07ccd018a89)
 ![trees2](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/2bbe4bb7-8a16-446b-b917-46698af93c5d)
@@ -8,8 +12,10 @@ Curve based system to quickly generate trees.
 ![trees](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/a730543f-b094-491d-8f58-4ce60e218c07)
 
 ### 1. Modeling
-* Place curves with a hierarchy that matches a real tree.
+* Place curves with a hierarchy that matches the branches of a real tree.
 * Click "Generate"
+* Each curve becomes a group of leaves (a branch of the tree).
+
 
 ![trees_modeling](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/03402393-fa2a-4921-b40f-3408e6376ca0)
 
@@ -18,15 +24,19 @@ Curve based system to quickly generate trees.
 > * Each curve is subdivided based on the "amount" parameter.
 > * For each point a leaf plane is created.
 > * The pivot is set between the curve point and the center of the plane, so that it rotates like a real leaf.
-> * Planes are actually pentagons. The 5th control vertex is along an edge and used to rotates the UVs.
+> * Curves pivot points become the branches pivot points.
 > * UVs are scatterd and randomized for leaves to be painted in Substance.
 
 ### 2. Rigging
 * A name-based autorig.
 * Hierarchy and names come from the modeling stage.
+* Same goes for pivot points.
 * Parameters let you customize the orientation of the controllers to match the asset.
 * The same tool was used for the bushes ! With a corresponding branch hierarchy.
 
 ### 3. Animation
 * Select a channel
 * Click "Animate"
+* It was intended for our vegetation, but it is actually a generic noise machine
+
+[Back to top](#Trees)
