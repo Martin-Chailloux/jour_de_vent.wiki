@@ -2,7 +2,7 @@
 * [Props rigger](#props-rigger)
 * [Dynamics](#dynamics)
 * [Extract faces](#extract-faces)
-* [LOD +](#lod-+)
+* [Increase LOD](#increase-lod)
 * [Camera selector](#camera-selector)
 * [Cyclist constraints](#cyclist-constraints)
 
@@ -20,7 +20,7 @@
 
 ## Extract faces
 
-## LOD +
+## Increase LOD
 > Duplicates a group and add subdivisions to every asset in it.
 
 ![lod](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/1f8aa459-9ccd-42df-afc9-34282de86bb3)
