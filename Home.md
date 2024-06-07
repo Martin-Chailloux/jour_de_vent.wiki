@@ -5,9 +5,7 @@
 * [Fences](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Fences)
 
 ## 2. Wind deformer
-> Simulates the wind's effects on any asset, using an ocean shader with maya's texture deformer.
-* [code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Wind)
-* [demo](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Wind-deformer)
+> Simulates the [wind](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Wind-deformer)'s effects on any asset, using an ocean shader with maya's texture deformer.
 
 ## 3. Helpers
 > Tools to help other members of the tem to work faster.
