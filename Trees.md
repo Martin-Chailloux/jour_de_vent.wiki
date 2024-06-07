@@ -1,5 +1,6 @@
-Curve based system to quickly generate trees.
 [code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Trees)
+
+Curve based system to quickly generate trees.
 
 1. [Modeling](#1-modeling)
 2. [Rigging](#2-rigging)
