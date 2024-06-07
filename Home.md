@@ -7,7 +7,7 @@
 ## 2. Wind deformer
 > Simulates the wind's effects on any asset, using an ocean shader with maya's texture deformer.
 * [code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Wind)
-* [page](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Wind-deformer)
+* [demo](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Wind-deformer)
 
 ## 3. Helpers
 > Tools to help other members of the tem to work faster.
