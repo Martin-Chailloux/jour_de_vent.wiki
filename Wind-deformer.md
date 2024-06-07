@@ -1,1 +1,1 @@
-aze
+Simulates the wind's effects on any asset, using an ocean shader with maya's texture deformer.
