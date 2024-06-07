@@ -15,7 +15,7 @@ When using a usual joints based autorig, adapting the controlers shape to the ch
 Joints placement and orientation is determined from guides that matches the final controller's shape.
 
 ### Controllers shape
-The goal is to have a clean rig that only shows necessary information. Most controllers are pentagons and point to a single direction. The viewport should be easy to read and give clear feedback on the controller's orientation.
+The goal is to have a clean rig that only shows necessary information. Default shape is a pentagon and points to a single direction. The viewport should be easy to read and give clear feedback on the controller's orientation.
 
 ![image](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/78cc98f2-956e-479b-9bba-4e81a1b4b7b4)
 
