@@ -1,1 +1,1 @@
-Grass planes, aimed at receiving the wind deformers's effects.
+Grass planes, aimed at receiving the [Wind Deformer](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Wind-deformer)'s effects.
