@@ -1,4 +1,4 @@
-see [code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Helpers)
+[code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Helpers)
 
 # Glossary
 * [Props rigger](#props-rigger)
@@ -35,5 +35,11 @@ see [code](https://github.com/Martin-Chailloux/jour_de_vent/tree/main/Helpers)
 ## Camera selector
 > Cycles through cameras' main control.
 
+![cameras](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/6f413a0b-5273-4906-9ab2-9a54c7b3b4af)
+
+
+
 ## Cyclist constraints
 > A quick way to constrain our Cyclist to her bicycle.
+
+![cyclist](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/f2070c34-69d7-4412-b2a3-9602029111f6)
