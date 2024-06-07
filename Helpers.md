@@ -31,4 +31,7 @@
 
 
 ## Camera selector
+> Cycles through cameras' main control.
+
 ## Cyclist constraints
+> A quick way to constrain our Cyclist to her bicycle.
