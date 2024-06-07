@@ -2,7 +2,7 @@
 > Quick creation of assets for  our decors, easy to iterate. Autorigs for trees and bushes in the wind. 
 * [Trees](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Generators#trees)
 * [Grass](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Grass)
-* Fences
+* [Fences](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Fences)
 
 ## 2. Wind deformer
 > Simulates the wind's effects on any asset, using an ocean shader with maya's texture deformer.
