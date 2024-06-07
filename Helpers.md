@@ -10,7 +10,7 @@
 ## Props rigger
 > Quick and easy to use autorig for assets, using two locators' position.
 
-![props_rigger](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/f3e747c1-ae0f-4690-9cf0-498377be1d1a)
+![props_rigger](https://github.com/Martin-Chailloux/jour_de_vent/assets/132166620/4643fa59-ed7b-4032-96d5-25577b60c9d4)
 
 
 ## Dynamics
