@@ -1,3 +1,6 @@
+A list of Maya Python tools I made during the year for our graduation short movie Jour de Vent.
+I had a lot of fun making them, and would love to work on similar projects in the future !
+
 ## 1. Autorig
 > [Autorig](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Autorig) for humans and quadrupeds. It utilizes controllers as guides to determine the placement of the joints. 
 
