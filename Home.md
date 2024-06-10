@@ -6,7 +6,7 @@ I had a lot of fun making them, and would love to work on similar projects in th
 > [Autorig](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Autorig) for humans and quadrupeds. It utilizes controllers as guides to determine the placement of the joints. 
 
 ## 2. Skin manager
-> This custom [window](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Skin-manager) helped me a lot with the skinning process of our 10 characters.
+> This custom [window](https://github.com/Martin-Chailloux/jour_de_vent/wiki/Skin-manager) helped a lot with the skinning process of our 10 characters.
 
 ## 2. Generators
 > Quick creation of assets for  our decors, easy to iterate. Autorigs for trees and bushes in the wind. 
